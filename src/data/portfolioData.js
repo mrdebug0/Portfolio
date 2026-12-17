@@ -10,8 +10,8 @@ export const PROFILE = {
     'Computer Science undergraduate with hands-on experience developing full-stack web applications and AI-powered software using React.js, Node.js, Express.js, Flask, and Python. Passionate about software engineering, problem solving, and building scalable applications through practical projects and continuous learning.',
   email: 'prashantmenaria77@gmail.com',
   phone: '+91-9664181232',
-  portraitImage: '/images/prashant-portrait.jpg',
-  heroImage: '/images/hero-workspace.jpg',
+  portraitImage: `${import.meta.env.BASE_URL}images/prashant-portrait.jpg`,
+  heroImage: `${import.meta.env.BASE_URL}images/hero-workspace.jpg`,
   // Update these URLs with your exact GitHub & LinkedIn profile links
   github: 'https://github.com/',
   linkedin: 'https://linkedin.com/in/',
@@ -64,7 +64,7 @@ export const PROJECTS = [
     subtitle: 'Real-Time AI-Curated News & Summarization Platform',
     date: 'Dec 2026',
     category: 'AI & ML',
-    image: '/images/project-ai-news.jpg',
+    image: `${import.meta.env.BASE_URL}images/project-ai-news.jpg`,
     description:
       'An intelligent news aggregation platform that fetches, categorizes, and summarizes the latest tech and global stories using AI pipelines for distraction-free reading.',
     highlights: [
@@ -82,7 +82,7 @@ export const PROJECTS = [
     subtitle: 'AI-Powered Business Management & Digital Ledger Platform',
     date: 'Jul 2026',
     category: 'Full-Stack',
-    image: '/images/project-leadgerx.jpg',
+    image: `${import.meta.env.BASE_URL}images/project-leadgerx.jpg`,
     description:
       'A full-stack business management platform built to streamline customers, inventory, transactions, and Udhaar records for small businesses.',
     highlights: [
@@ -100,7 +100,7 @@ export const PROJECTS = [
     subtitle: 'Intelligent Document Question-Answering Application',
     date: 'Aug 2025',
     category: 'AI & ML',
-    image: '/images/project-pdbot.jpg',
+    image: `${import.meta.env.BASE_URL}images/project-pdbot.jpg`,
     description:
       'An AI-powered document Q&A web application that lets users upload PDF documents and receive fast, contextual answers in natural language.',
     highlights: [
@@ -118,7 +118,7 @@ export const PROJECTS = [
     subtitle: 'Content-Based ML Recommendation System',
     date: 'May 2025',
     category: 'AI & ML',
-    image: '/images/project-movie.jpg',
+    image: `${import.meta.env.BASE_URL}images/project-movie.jpg`,
     description:
       'A content-based movie recommendation system engineered during a 3-day college hackathon in a four-member collaborative team.',
     highlights: [
