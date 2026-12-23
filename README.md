@@ -1,51 +1,61 @@
-# Prashant Menaria — AI/ML Developer Portfolio
+<div align="center">
 
-A responsive personal portfolio built with React, Vite, and Tailwind CSS to showcase selected software projects, technical skills, and professional background.
+# Prashant Menaria — Developer Portfolio
+### AI/ML · Full-Stack Development · Software Projects
 
-<p>
-  <a href="https://mrdebug0.github.io/Portfolio/">Open Portfolio</a> ·
-  <a href="https://github.com/mrdebug0/Portfolio">Source Code</a> ·
-  <a href="https://www.linkedin.com/in/prashant-menaria-43a7b4320/">LinkedIn</a>
-</p>
+A responsive portfolio website presenting selected projects, technical skills, and professional background.
 
----
+[![Live Portfolio](https://img.shields.io/badge/Portfolio-Live-FF6B5B?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mrdebug0.github.io/Portfolio/)
+[![Source Code](https://img.shields.io/badge/Source-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/mrdebug0/Portfolio)
 
-A modern, responsive personal portfolio built with **React**, **Vite**, and **Tailwind CSS**, featuring a continuous **Navy (`#14213D`) + Cream (`#F4EDE0`) + Coral (`#FF6B5B`)** fluted-glass backdrop, floating pill navigation, and borderless frosted glassmorphism.
+</div>
 
 ---
 
-## Features
+## Overview
 
-- **Continuous Fluted-Glass Backdrop**: Full-page radial Navy, Coral, and Cream ambient glow with subtle fluted-glass ribbing across every section.
-- **Floating Glass Navigation**: Sticky transparent header with a centered frosted-glass nav pill, profile avatar, and mobile drawer (`Escape`-key and click-to-close support).
-- **Filterable Project Showcase**: Filter projects by category (`All`, `Full-Stack`, `AI & ML`) with live counts and an accessible native `<dialog>` Case Study modal.
-- **Centralized Data Layer**: Update profile details, skills, projects, experience, and social links in one file (`src/data/portfolioData.js`).
-- **Responsive & Accessible**: Mobile-first grid layouts, keyboard-navigable controls, semantic landmarks, and `prefers-reduced-motion` support.
-- **Interactive Contact Section**: One-click copy-to-clipboard email button and a contact form that opens a pre-filled `mailto:` draft.
+This portfolio is built with React, Vite, and Tailwind CSS. It uses a navy, cream, and coral visual identity with a glass-inspired interface, responsive navigation, and filterable project showcases.
 
----
+The project content is centralized so profile information, skills, projects, experience, and social links can be maintained from a single data file.
 
-## Tech Stack
+## Contents
 
-- **Framework**: [React 19](https://react.dev/) + [Vite 6](https://vite.dev/)
-- **Styling**: [Tailwind CSS v4](https://tailwindcss.com/) (`@tailwindcss/vite`)
-- **Icons**: [Lucide React](https://lucide.dev/)
-- **Typography**: `Plus Jakarta Sans`, `Inter`, and `JetBrains Mono`
+- [Highlights](#-highlights)
+- [Technology Stack](#-technology-stack)
+- [Project Structure](#-project-structure)
+- [Run Locally](#-run-locally)
+- [Build & Deployment](#-build--deployment)
+- [Customization](#-customization)
 
----
+## ✨ Highlights
 
-## Project Structure
+| Feature | Description |
+|---|---|
+| Responsive layout | Mobile-first layouts for desktop, tablet, and mobile screens. |
+| Project filters | Browse projects by All, Full-Stack, and AI & ML categories. |
+| Case study modal | Open project details in an accessible dialog. |
+| Centralized content | Manage portfolio data from `src/data/portfolioData.js`. |
+| Glass-inspired UI | Navy, cream, and coral palette with frosted-glass styling. |
+| Accessible interactions | Keyboard-friendly navigation and reduced-motion support. |
+| Contact actions | Copy email and open a pre-filled email draft. |
+
+## 🧰 Technology Stack
+
+| Category | Technology |
+|---|---|
+| UI framework | React 19 |
+| Build tool | Vite 6 |
+| Styling | Tailwind CSS v4 |
+| Icons | Lucide React |
+| Typography | Plus Jakarta Sans, Inter, JetBrains Mono |
+| Deployment | GitHub Pages |
+
+## 📁 Project Structure
 
 ```text
 Portfolio/
 ├── public/
 │   └── images/
-│       ├── prashant-portrait.jpg
-│       ├── hero-workspace.jpg
-│       ├── project-ai-news.jpg
-│       ├── project-leadgerx.jpg
-│       ├── project-pdbot.jpg
-│       └── project-movie.jpg
 ├── src/
 │   ├── components/
 │   │   ├── Navbar.jsx
@@ -65,68 +75,60 @@ Portfolio/
 └── vite.config.js
 ```
 
----
+## 🚀 Run Locally
 
-## Getting Started
+### 1. Clone the repository
 
-### 1. Install Dependencies
+```bash
+git clone https://github.com/mrdebug0/Portfolio.git
+cd Portfolio
+```
+
+### 2. Install dependencies
 
 ```bash
 npm install
 ```
 
-### 2. Run Development Server
+### 3. Start the development server
 
 ```bash
 npm run dev
 ```
 
-Open the local URL printed in the terminal (typically `http://localhost:5173/`).
+Open the local URL printed by Vite (usually http://localhost:5173).
 
-### 3. Build for Production
+## 🏗️ Build & Deployment
+
+Create a production build:
 
 ```bash
 npm run build
 ```
 
-Preview the production bundle locally with:
+Preview it locally:
 
 ```bash
 npm run preview
 ```
 
----
+The site is deployed using GitHub Pages:
 
-## Customization
+**Live URL:** https://mrdebug0.github.io/Portfolio/
 
-1. **Content & Links**: Edit `src/data/portfolioData.js` to update your bio, GitHub/LinkedIn URLs, skills, projects, and experience entries.
-2. **Images**: Replace any image inside `public/images/` while keeping the same filenames (or update the paths in `src/data/portfolioData.js`).
+## 🛠️ Customization
 
----
+1. Update profile details, skills, projects, experience, and social links in `src/data/portfolioData.js`.
+2. Replace images in `public/images/` or update their paths in the portfolio data.
+3. Run `npm run build` to verify the production bundle before deployment.
 
-## Deployment
+## 🔗 Links
 
-This Vite app builds to static assets in `dist/` and can be deployed for free on:
-
-- **Vercel** (`npm run build` / output directory: `dist`)
-- **Netlify** (`npm run build` / publish directory: `dist`)
-- **GitHub Pages**
-
----
-
-## Contact
-
-- **Name**: Prashant Menaria
-- **Email**: prashantmenaria77@gmail.com
-- **Location**: Udaipur, Rajasthan
-
-
----
+- **Live portfolio:** https://mrdebug0.github.io/Portfolio/
+- **Source code:** https://github.com/mrdebug0/Portfolio
+- **GitHub profile:** https://github.com/mrdebug0
+- **LinkedIn:** https://www.linkedin.com/in/prashant-menaria-43a7b4320/
 
 ## Author
 
-**Prashant Menaria** · B.Tech Computer Science & Engineering (2027)
-
-- Portfolio: https://mrdebug0.github.io/Portfolio/
-- GitHub: https://github.com/mrdebug0
-- LinkedIn: https://www.linkedin.com/in/prashant-menaria-43a7b4320/
+**Prashant Menaria** · B.Tech Computer Science Engineering · Expected 2027
