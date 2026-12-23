@@ -1,6 +1,7 @@
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import AboutSkills from './components/AboutSkills';
+import AISystemsLab from './components/AISystemsLab';
 import Projects from './components/Projects';
 import Experience from './components/Experience';
 import Contact from './components/Contact';
@@ -18,6 +19,7 @@ export default function App() {
         <main className="flex-1">
           <Hero />
           <AboutSkills />
+          <AISystemsLab />
           <Projects />
           <Experience />
           <Contact />

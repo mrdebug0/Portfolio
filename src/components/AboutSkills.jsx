@@ -1,21 +1,23 @@
 import {
   BrainCircuit,
-  Cloud,
   Code2,
-  Database,
+  Cpu,
   GraduationCap,
-  Layout,
+  LineChart,
   Server,
+  Sparkles,
+  Wrench,
 } from 'lucide-react';
 import { PROFILE, SKILL_CATEGORIES } from '../data/portfolioData';
+import Tilt3DCard from './Tilt3DCard';
 
 const CATEGORY_ICONS = {
   languages: Code2,
-  frontend: Layout,
-  backend: Server,
-  databases: Database,
-  aiml: BrainCircuit,
-  'cloud-tools': Cloud,
+  'ml-ds': LineChart,
+  'deep-learning': Cpu,
+  genai: Sparkles,
+  'backend-db': Server,
+  'devops-tools': Wrench,
 };
 
 export default function AboutSkills() {
@@ -32,18 +34,18 @@ export default function AboutSkills() {
               id="about-heading"
               className="mt-3 font-display text-3xl font-extrabold tracking-tight text-white sm:text-4xl"
             >
-              Practical, scalable software built with care.
+              Intelligent automation built on solid engineering.
             </h2>
             <p className="mt-4 text-base leading-relaxed text-[#F4EDE0]/80">
               I&apos;m a 4th-year Computer Science Engineering student based in{' '}
               <span className="font-semibold text-white">{PROFILE.location}</span>. My
-              work bridges modern full-stack web engineering and applied AI—turning
-              real-world ideas into clean, responsive, and reliable products.
+              focus is building AI-powered software, multi-agent systems, and production
+              Python pipelines that solve real-world problems cleanly.
             </p>
           </div>
 
           <div className="grid gap-4 sm:grid-cols-2 lg:col-span-7">
-            <div className="glass-panel glass-panel-hover rounded-3xl p-6">
+            <Tilt3DCard className="rounded-3xl p-6" intensity={6}>
               <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-[#FF6B5B] text-white shadow-md shadow-[#FF6B5B]/25">
                 <GraduationCap className="h-5 w-5" aria-hidden="true" />
               </div>
@@ -54,26 +56,26 @@ export default function AboutSkills() {
                 Expected Graduation: {PROFILE.graduation}
               </p>
               <p className="mt-3 text-sm leading-relaxed text-[#F4EDE0]/75">
-                Core focus in Data Structures &amp; Algorithms, OOP, DBMS, Web
-                Engineering, and Machine Learning.
+                Focused on Machine Learning, Deep Learning, Generative AI, Databases, and
+                scalable backend engineering.
               </p>
-            </div>
+            </Tilt3DCard>
 
-            <div className="glass-panel glass-panel-hover rounded-3xl p-6">
+            <Tilt3DCard className="rounded-3xl p-6" intensity={6}>
               <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-[#F4EDE0] text-[#14213D]">
                 <BrainCircuit className="h-5 w-5" aria-hidden="true" />
               </div>
               <h3 className="mt-4 font-display text-lg font-bold text-white">
-                Applied AI &amp; ML Systems
+                Applied AI &amp; Multi-Agent Systems
               </h3>
               <p className="mt-1 font-mono text-xs font-semibold uppercase tracking-wider text-[#F4EDE0]/70">
-                Python, PyTorch &amp; LLM Pipelines
+                Python, LLMs, RAG &amp; FastAPI
               </p>
               <p className="mt-3 text-sm leading-relaxed text-[#F4EDE0]/75">
-                From training Scikit-learn &amp; deep learning models to building Flask/React
-                interfaces that turn AI pipelines into usable products.
+                Designing supervisor-worker agent graphs, RAG pipelines, and typed Python
+                services backed by PostgreSQL &amp; Docker.
               </p>
-            </div>
+            </Tilt3DCard>
           </div>
         </div>
       </section>
@@ -93,8 +95,8 @@ export default function AboutSkills() {
             </h2>
           </div>
           <p className="max-w-md text-sm text-[#F4EDE0]/75">
-            A balanced stack spanning frontend interfaces, backend APIs, databases, and
-            machine learning frameworks.
+            Specialized in Python, Machine Learning, Deep Learning, Generative AI, and
+            production backend tooling.
           </p>
         </div>
 
@@ -102,9 +104,10 @@ export default function AboutSkills() {
           {SKILL_CATEGORIES.map((category) => {
             const Icon = CATEGORY_ICONS[category.id] || Code2;
             return (
-              <div
+              <Tilt3DCard
                 key={category.id}
-                className="glass-panel glass-panel-hover rounded-3xl p-6"
+                className="rounded-3xl p-6"
+                intensity={5}
               >
                 <div className="flex items-center gap-3">
                   <div className="flex h-10 w-10 items-center justify-center rounded-2xl bg-white/10 text-[#FF6B5B]">
@@ -125,7 +128,7 @@ export default function AboutSkills() {
                     </span>
                   ))}
                 </div>
-              </div>
+              </Tilt3DCard>
             );
           })}
         </div>

@@ -1,5 +1,6 @@
 import { ArrowRight, Github, Linkedin, Mail, MapPin, Sparkles } from 'lucide-react';
 import { HIGHLIGHTS, PROFILE } from '../data/portfolioData';
+import Tilt3DCard from './Tilt3DCard';
 
 export default function Hero() {
   return (
@@ -15,9 +16,9 @@ export default function Hero() {
             </div>
 
             <h1 className="mt-6 font-display text-4xl font-extrabold leading-[1.04] tracking-tight text-white sm:text-5xl lg:text-6xl">
-              Software that feels
+              AI systems that feel
               <br />
-              <span className="text-[#F4EDE0]">sharp, fast &amp; intelligent.</span>
+              <span className="text-[#F4EDE0]">autonomous, fast &amp; reliable.</span>
             </h1>
 
             <p className="mt-4 flex flex-wrap items-center gap-x-3 gap-y-1 font-mono text-xs uppercase tracking-wider text-[#F4EDE0]/80">
@@ -45,19 +46,19 @@ export default function Hero() {
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </a>
               <a
-                href="#contact"
+                href="#architecture"
                 className="glass-panel inline-flex items-center gap-2 rounded-full px-6 py-3 text-sm font-semibold text-white transition hover:bg-white/15 focus:outline-none focus-visible:ring-2 focus-visible:ring-white"
               >
-                Contact Me
+                AI Blueprint
               </a>
             </div>
           </div>
 
-          {/* Right: Borderless Frosted-Glass Portrait Card */}
+          {/* Right: 3D Interactive Frosted-Glass Portrait Card */}
           <div className="lg:col-span-5">
-            <div className="glass-panel rounded-3xl p-6">
-              <div className="flex items-center gap-4">
-                <div className="h-24 w-24 shrink-0 overflow-hidden rounded-full shadow-lg ring-2 ring-[#FF6B5B]/60 sm:h-28 sm:w-28">
+            <Tilt3DCard className="rounded-3xl p-6" intensity={8}>
+              <div className="flex items-center gap-4" style={{ transform: 'translateZ(20px)' }}>
+                <div className="h-24 w-24 shrink-0 overflow-hidden rounded-full shadow-lg ring-2 ring-[#FF6B5B]/70 sm:h-28 sm:w-28">
                   <img
                     src={PROFILE.portraitImage}
                     alt={PROFILE.name}
@@ -75,8 +76,11 @@ export default function Hero() {
                 </div>
               </div>
 
-              <div className="mt-6 grid grid-cols-2 gap-3">
-                <div className="rounded-2xl bg-white/[0.06] p-3.5">
+              <div
+                className="mt-6 grid grid-cols-2 gap-3"
+                style={{ transform: 'translateZ(14px)' }}
+              >
+                <div className="rounded-2xl bg-white/[0.07] p-3.5">
                   <p className="font-mono text-[10px] uppercase tracking-wider text-[#F4EDE0]/65">
                     Graduation
                   </p>
@@ -84,17 +88,20 @@ export default function Hero() {
                     {PROFILE.graduation}
                   </p>
                 </div>
-                <div className="rounded-2xl bg-white/[0.06] p-3.5">
+                <div className="rounded-2xl bg-white/[0.07] p-3.5">
                   <p className="font-mono text-[10px] uppercase tracking-wider text-[#F4EDE0]/65">
                     Core Stack
                   </p>
                   <p className="mt-1 font-display text-base font-bold text-white">
-                    Python + AI/ML
+                    Python + GenAI
                   </p>
                 </div>
               </div>
 
-              <div className="mt-4 flex items-center justify-between gap-3 rounded-2xl bg-white/[0.06] px-4 py-3">
+              <div
+                className="mt-4 flex items-center justify-between gap-3 rounded-2xl bg-white/[0.07] px-4 py-3"
+                style={{ transform: 'translateZ(10px)' }}
+              >
                 <span className="font-mono text-xs text-[#F4EDE0]/85">Connect</span>
                 <div className="flex items-center gap-2">
                   <a
@@ -124,7 +131,7 @@ export default function Hero() {
                   </a>
                 </div>
               </div>
-            </div>
+            </Tilt3DCard>
           </div>
         </div>
 
