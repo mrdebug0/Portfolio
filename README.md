@@ -1,4 +1,14 @@
-# Prashant Menaria — AI & ML Developer Portfolio
+# Prashant Menaria — AI/ML Developer Portfolio
+
+A responsive personal portfolio built with React, Vite, and Tailwind CSS to showcase selected software projects, technical skills, and professional background.
+
+<p>
+  <a href="https://mrdebug0.github.io/Portfolio/">Open Portfolio</a> ·
+  <a href="https://github.com/mrdebug0/Portfolio">Source Code</a> ·
+  <a href="https://www.linkedin.com/in/prashant-menaria-43a7b4320/">LinkedIn</a>
+</p>
+
+---
 
 A modern, responsive personal portfolio built with **React**, **Vite**, and **Tailwind CSS**, featuring a continuous **Navy (`#14213D`) + Cream (`#F4EDE0`) + Coral (`#FF6B5B`)** fluted-glass backdrop, floating pill navigation, and borderless frosted glassmorphism.
 
@@ -109,3 +119,14 @@ This Vite app builds to static assets in `dist/` and can be deployed for free on
 - **Name**: Prashant Menaria
 - **Email**: prashantmenaria77@gmail.com
 - **Location**: Udaipur, Rajasthan
+
+
+---
+
+## Author
+
+**Prashant Menaria** · B.Tech Computer Science & Engineering (2027)
+
+- Portfolio: https://mrdebug0.github.io/Portfolio/
+- GitHub: https://github.com/mrdebug0
+- LinkedIn: https://www.linkedin.com/in/prashant-menaria-43a7b4320/
