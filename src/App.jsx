@@ -3,7 +3,6 @@ import Hero from './components/Hero';
 import AboutSkills from './components/AboutSkills';
 import AISystemsLab from './components/AISystemsLab';
 import Projects from './components/Projects';
-import Experience from './components/Experience';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
 
@@ -21,7 +20,6 @@ export default function App() {
           <AboutSkills />
           <AISystemsLab />
           <Projects />
-          <Experience />
           <Contact />
         </main>
         <Footer />

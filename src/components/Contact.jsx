@@ -38,7 +38,7 @@ export default function Contact() {
         {/* Left Column: Direct Info */}
         <div className="lg:col-span-5">
           <span className="glass-panel inline-block rounded-full px-3.5 py-1 font-mono text-xs font-semibold uppercase tracking-widest text-[#FF6B5B]">
-            05 / Get In Touch
+            04 / Get In Touch
           </span>
           <h2
             id="contact-heading"
